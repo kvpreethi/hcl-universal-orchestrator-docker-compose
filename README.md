@@ -31,7 +31,7 @@ The compressed file contains the following files, scripts, and folder:
 * **main.env**: This file centralizes configuration parameters, such as registry credentials, connectivity settings, and secrets.
 * **uno.env**: The environment configuration file that contains unparsed values acting as placeholders. During the deployment, the placeholders in this file dynamically pull their concrete data from the values that you specify in the **main.env** file. 
 * **agenticbuilder.env**: This file contains the configuration parameters for the Agentic AI Builder services.
-* **fabric.env**: This file contains the environment configuration parameters for the Agentic Fabric services (secrets remain centralized in main.env).
+* **fabric.env**: This file contains the environment configuration parameters for the Agentic Fabric services.
 * **downloadImages.sh/.ps1**: These scripts download all required images to a portable **.tar** archive.
 * **loadImages.sh/.ps1**: These scripts load images from the **.tar** archive into the local container registry.
 * **engines**: This folder contains the **uno.json** file, which specifies the engine connection configuration.
