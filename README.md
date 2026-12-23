@@ -100,6 +100,15 @@ The following table describes the optional services that you can activate by usi
 | **agentic-cm** | `agenticbuilder` | — | Agentic AI Builder configuration manager |
 | **agentic-ams** | `agenticbuilder` | 8000 | Agentic AI Builder AMS |
 
+| Service | Profile | Port | Description |
+|---------|---------|------|-------------|
+| **ClickHouse** | `fabric` | 8123, 9000 | Stores trace analytics for Langfuse |
+| **MinIO** | `fabric` | — | S3-compatible object storage |
+| **OPA (Open Policy Agent)** | `fabric` | — | Handles policy and access control rules |
+| **LiteLLM AI Gateway** | `fabric` | — | Routes and manages requests to AI models |
+| **Redpanda Connect** | `fabric` | — | Audit fanout consumer for event processing |
+| **mem0** | `fabric` | — | Manages AI memory and context |
+
 ## Compose profiles
 The following table describes the available compose profiles and the specific services 
 that they start:
@@ -108,6 +117,7 @@ that they start:
 |---------|---------------|
 | *(none)* | Core services only |
 | `agenticbuilder` | Core + Agentic Builder services |
+| `fabric` | Core + Agentic Fabric services |
 | `full` | All services |
 
 
