@@ -242,8 +242,11 @@ To install Agentic Fabric along with the deployment, run the following command:
 docker compose --env-file main.env --profile fabric -f docker-compose.yml up -d
 ```
 **Podman**:
+```
 podman compose --env-file main.env --profile fabric -f docker-compose.yml up -d
 ```
+
+
 * Deployment with all services
 
 To install Agentic AI Builder and other services with the deployment, run the following command:
