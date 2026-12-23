@@ -27,17 +27,20 @@ This document includes the following topics:
 ## Package contents
 
 The compressed file contains the following files, scripts, and folder:
-* **docker-compose.yml**: This file defines the UnO services, including console-aio, externalpod, plugins, and agentic.
+* **docker-compose.yml**: This file defines the UnO services, including console-aio, externalpod, plugins, and agentic fabric.
 * **main.env**: This file centralizes configuration parameters, such as registry credentials, connectivity settings, and secrets.
 * **uno.env**: The environment configuration file that contains unparsed values acting as placeholders. During the deployment, the placeholders in this file dynamically pull their concrete data from the values that you specify in the **main.env** file. 
 * **agenticbuilder.env**: This file contains the configuration parameters for the Agentic AI Builder services.
+* **fabric.env**: This file contains the environment configuration parameters for the Agentic Fabric services (secrets remain centralized in main.env).
 * **downloadImages.sh/.ps1**: These scripts download all required images to a portable **.tar** archive.
 * **loadImages.sh/.ps1**: These scripts load images from the **.tar** archive into the local container registry.
 * **engines**: This folder contains the **uno.json** file, which specifies the engine connection configuration.
 * **scripts**: The folder contains the following scripts:
     *    **generate-certs.sh**: Automatically generates all TLS certificates during the first installation.
     * **fix-files.sh**: Fixes PGVector file permissions and applies the database configuration.
+	* **fix-fabric-files.sh**: Validates required secrets, builds the combined CA bundle, and sets key permissions for non-root containers.
 * **security**: Stores the TLS certificates that are automatically generated during deployment.
+* **pgvector**: This folder contains fabric_schema.sql, which creates the Agentic Fabric databases and roles without modifying the existing agentic or RAG databases.
 
 
 
